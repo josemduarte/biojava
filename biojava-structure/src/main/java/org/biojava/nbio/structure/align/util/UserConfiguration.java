@@ -49,6 +49,10 @@ public class UserConfiguration
 
 	public static final String PDB_FORMAT   = "PDB";
 	public static final String MMCIF_FORMAT = "mmCif";
+	/**
+	 * @deprecated RCSB no longer serves MMTF. Use BinaryCIF instead. To be removed in BioJava 8.
+	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static final String MMTF_FORMAT  = "mmtf";
 	public static final String BCIF_FORMAT  = "bcif";
 
@@ -335,6 +339,10 @@ public class UserConfiguration
 
 			}
 
+	/**
+	 * @deprecated Unused in BioJava. To be removed in BioJava 8.
+	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static UserConfiguration fromStartupParams(StartupParameters params) {
 		UserConfiguration config = new UserConfiguration();
 		config.setPdbFilePath(params.getPdbFilePath());

@@ -43,7 +43,10 @@ import java.util.*;
  *
  * @author dmyerstu
  * @since 3.0.6
+ *
+ * @deprecated Unused in BioJava. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class Astral {
 
 	/**

@@ -29,7 +29,10 @@ package org.biojava.nbio.structure.io.util;
  * make that hulking giant of a class even more gigantic.
  *
  * @author Ulysse Carion
+ *
+ * @deprecated Internal use only. Will be made non-public in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class PDBTemporaryStorageUtils {
 	/**
 	 * Temporary data storage for LINK records. This is necessary because LINK

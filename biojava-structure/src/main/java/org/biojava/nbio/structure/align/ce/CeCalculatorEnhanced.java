@@ -54,7 +54,9 @@ import javax.vecmath.Matrix4d;
  * @author Spencer Bliven
  * @author Andreas Prlic
  *
+ * @deprecated Unused in BioJava. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class CeCalculatorEnhanced {
 
 	protected static final boolean isPrint = true;

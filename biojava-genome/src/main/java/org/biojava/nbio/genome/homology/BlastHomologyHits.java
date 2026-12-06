@@ -29,7 +29,10 @@ import java.util.LinkedHashMap;
 /**
  *
  * @author Scooter Willis 
+ *
+ * @deprecated A developer script, not part of the BioJava API. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class BlastHomologyHits {
 
 	static public LinkedHashMap<String, ArrayList<String>> getMatches(File xmlBlastHits, double ecutoff) throws Exception {

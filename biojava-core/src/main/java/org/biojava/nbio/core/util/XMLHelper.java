@@ -57,7 +57,10 @@ public class XMLHelper {
 	 * @param parentElement
 	 * @param elementName
 	 * @return the new child element
+	 *
+	 * @deprecated Used only in tests. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static Element addChildElement(Element parentElement, String elementName) {
 		Element childElement = parentElement.getOwnerDocument().createElement(elementName);
 		parentElement.appendChild(childElement);
@@ -91,7 +94,10 @@ public class XMLHelper {
 	 * Create a new, empty {@code}org.w3c.dom.Document{@code}
 	 * @return a new {@code}org.w3c.dom.Document{@code}
 	 * @throws ParserConfigurationException
+	 *
+	 * @deprecated Used only in tests. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static Document getNewDocument() throws ParserConfigurationException  {
 
 		//Create instance of DocumentBuilderFactory
@@ -140,7 +146,10 @@ public class XMLHelper {
 	 * @param document
 	 * @param outputStream
 	 * @throws TransformerException
+	 *
+	 * @deprecated Used only in tests. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static void outputToStream(Document document, OutputStream outputStream) throws TransformerException {
 		// Use a Transformer for output
 		TransformerFactory tFactory = TransformerFactory.newInstance();
@@ -159,7 +168,10 @@ public class XMLHelper {
 	 * @param element The starting element
 	 * @param parentName The tag name of the requested Element.
 	 * @return The found element, or {@code}null{@code} if no matching element is found,
+	 *
+	 * @deprecated Used only in tests. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static Element selectParentElement(Element element, String parentName) {
 		
 	    Node parentNode =  element.getParentNode();

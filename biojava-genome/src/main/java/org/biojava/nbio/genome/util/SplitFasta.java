@@ -35,7 +35,10 @@ import java.util.Map;
 /**
  * Utility to write each Fasta entry to a unique file
  * @author Scooter Willis 
+ *
+ * @deprecated A developer script, not part of the BioJava API. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class SplitFasta {
 
 	private static final Logger logger = LoggerFactory.getLogger(SplitFasta.class);

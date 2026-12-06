@@ -31,7 +31,9 @@ import org.biojava.nbio.structure.io.mmtf.MmtfActions;
  * A class to read MMTF files and cache them locally.
  * @author Anthony Bradley
  *
+ * @deprecated RCSB no longer serves MMTF. Use BinaryCIF instead. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class MMTFFileReader extends LocalPDBDirectory {
 
 

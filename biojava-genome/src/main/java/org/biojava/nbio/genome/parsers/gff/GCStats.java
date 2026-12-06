@@ -27,7 +27,10 @@ import java.util.Collection;
 /**
  *
  * @author Scooter Willis 
+ *
+ * @deprecated A developer script, not part of the BioJava API. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class GCStats {
 
 	public static double getGCStats(Collection<DNASequence> sequences) {

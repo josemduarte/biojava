@@ -165,7 +165,10 @@ public class StructurePairAligner {
 	 * example usage of this class
 	 *
 	 * @param args
+	 *
+	 * @deprecated Developer test code with hard-coded paths. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static void main(String[] args) throws Exception {
 		// UPDATE THE FOLLOWING LINES TO MATCH YOUR SETUP
 

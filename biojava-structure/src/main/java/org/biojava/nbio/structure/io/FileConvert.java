@@ -89,7 +89,10 @@ public class FileConvert {
 	 * Returns if the Connections should be added
 	 * default is true;
 	 * @return if the printConnections flag is set
+	 *
+	 * @deprecated Unused in BioJava. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public boolean doPrintConnections() {
 		return printConnections;
 	}
@@ -98,7 +101,10 @@ public class FileConvert {
 	 * connections are sometimes buggy in PDB files
 	 * so there are some cases where one might turn this off.
 	 * @param printConnections
+	 *
+	 * @deprecated Unused in BioJava. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public void setPrintConnections(boolean printConnections) {
 		this.printConnections = printConnections;
 	}
@@ -471,7 +477,9 @@ public class FileConvert {
 	 * @param xw  a XMLWriter object
 	 * @throws IOException ...
 	 *
+	 * @deprecated DAS is no longer in use. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public void toDASStructure(XMLWriter xw)
 			throws IOException
 	{

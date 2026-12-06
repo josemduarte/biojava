@@ -72,7 +72,9 @@ import org.slf4j.LoggerFactory;
  * @author Anthony Bradley
  * @since 5.0
  *
+ * @deprecated RCSB no longer serves MMTF. Use BinaryCIF instead. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class MmtfStructureReader implements StructureAdapterInterface, Serializable {
 
 	/** The Constant serialVersionUID. */

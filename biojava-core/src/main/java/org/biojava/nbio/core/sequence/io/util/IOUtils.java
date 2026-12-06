@@ -86,7 +86,10 @@ public class IOUtils {
 	 * @param br The reader to process
 	 * @param processor The processor to invoke on all lines
 	 * @throws ParserException Can throw this if we cannot parse the given reader
+	 *
+	 * @deprecated Unused in BioJava. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static void processReader(BufferedReader br, ReaderProcessor processor) {
 		String line;
 		try {

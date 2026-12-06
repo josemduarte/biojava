@@ -37,7 +37,10 @@ import java.util.List;
 /**
  *
  * @author Scooter Willis 
+ *
+ * @deprecated A developer script, not part of the BioJava API. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class GeneIDXMLReader {
 
 	private static final Logger logger = LoggerFactory.getLogger(GeneIDXMLReader.class);

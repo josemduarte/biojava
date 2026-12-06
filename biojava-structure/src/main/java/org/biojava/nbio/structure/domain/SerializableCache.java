@@ -37,7 +37,10 @@ import java.util.Map;
  * @param <V> the value type to be stored on the cache
  *
  * @since 3.0.3
+ *
+ * @deprecated Unused in BioJava. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class SerializableCache <K,V>{
 
 	private static final Logger logger = LoggerFactory.getLogger(SerializableCache.class);

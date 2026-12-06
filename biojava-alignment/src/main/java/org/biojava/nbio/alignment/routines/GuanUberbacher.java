@@ -47,7 +47,10 @@ public class GuanUberbacher<S extends Sequence<C>, C extends Compound> extends A
 	/**
 	 * Sets the default number of cuts added to each section during each pass.
 	 * @param defaultCutsPerSection the default number of cuts added to each section during each pass
+	 *
+	 * @deprecated Has no effect: cutsPerSection is never read by the alignment. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static void setDefaultCutsPerSection(int defaultCutsPerSection) {
 		defaultCutsPerSection = Math.max(1, defaultCutsPerSection);
 	}
@@ -82,7 +85,10 @@ public class GuanUberbacher<S extends Sequence<C>, C extends Compound> extends A
 	 * @param gapPenalty the gap penalties used during alignment
 	 * @param subMatrix the set of substitution scores used during alignment
 	 * @param cutsPerSection the number of cuts added to each section during each pass
+	 *
+	 * @deprecated Has no effect: cutsPerSection is never read by the alignment. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public GuanUberbacher(S query, S target, GapPenalty gapPenalty, SubstitutionMatrix<C> subMatrix,
 			int cutsPerSection) {
 		super(query, target, gapPenalty, subMatrix);
@@ -93,7 +99,10 @@ public class GuanUberbacher<S extends Sequence<C>, C extends Compound> extends A
 	 * Returns the number of cuts added to each section during each pass.
 	 *
 	 * @return the number of cuts added to each section during each pass
+	 *
+	 * @deprecated Has no effect: cutsPerSection is never read by the alignment. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public int getCutsPerSection() {
 		return cutsPerSection;
 	}
@@ -102,7 +111,10 @@ public class GuanUberbacher<S extends Sequence<C>, C extends Compound> extends A
 	 * Sets the number of cuts added to each section during each pass.
 	 *
 	 * @param cutsPerSection the number of cuts added to each section during each pass
+	 *
+	 * @deprecated Has no effect: cutsPerSection is never read by the alignment. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public void setCutsPerSection(int cutsPerSection) {
 		this.cutsPerSection = Math.max(1, cutsPerSection);
 	}

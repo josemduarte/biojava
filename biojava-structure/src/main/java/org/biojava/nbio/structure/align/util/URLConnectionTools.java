@@ -151,7 +151,10 @@ public class URLConnectionTools {
 	 * @param data the post data
 	 * @return an {@link InputStream} of response
 	 * @throws IOException due to an error opening the URL
+	 *
+	 * @deprecated Unused in BioJava. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static InputStream doPOST(URL url, String data) throws IOException
 	{
 		return doPOST(url,data,DEFAULT_CONNECTION_TIMEOUT);
@@ -167,7 +170,10 @@ public class URLConnectionTools {
 	 * @param timeout
 	 * @return an {@link InputStream} of response
 	 * @throws IOException due to an error opening the URL
+	 *
+	 * @deprecated Unused in BioJava. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static InputStream doPOST(URL url, String data, int timeout) throws IOException
 	{
 		URLConnection conn = openURLConnection(url, timeout);

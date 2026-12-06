@@ -35,7 +35,10 @@ import java.util.Set;
 /**
  * Helper methods for use with the Location classes. Taking its
  * inspiration from the RichSequence.Tools class from the old BioJava
+ *
+ * @deprecated Unused in BioJava. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class LocationHelper {
 
 	/**

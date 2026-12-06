@@ -28,6 +28,10 @@ import org.biojava.nbio.structure.StructureException;
 import org.biojava.nbio.structure.StructureIO;
 import org.biojava.nbio.structure.io.mmtf.MmtfActions;
 
+/**
+ * @deprecated RCSB no longer serves MMTF. Use BinaryCIF instead. To be removed in BioJava 8.
+ */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class DemoMmtfWriter {
 
 	public static void main(String[] args) throws IOException, StructureException {

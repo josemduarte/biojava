@@ -47,6 +47,10 @@ public class CollectionTools {
 		return a;
 	}
 
+	/**
+	 * @deprecated Unused in BioJava. To be removed in BioJava 8.
+	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static Object randomPick(Collection<Number> col) {
 		Object[] objs = col.toArray(new Object[col.size()]);
 		return objs[(int) Math.floor(Math.random() * objs.length)];

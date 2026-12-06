@@ -54,7 +54,10 @@ p.close();
  * @author Andreas Prlic
  * @since 1.5
  * @version %I% %G%
+ *
+ * @deprecated Unused in BioJava. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class Mutator{
 	List<String> supportedAtoms;
 

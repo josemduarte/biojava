@@ -81,7 +81,10 @@ public class StringManipulationHelper  {
 	 * @author andreas
 	 * @param stream
 	 * @return a possibly empty but non-null String
+	 *
+	 * @deprecated Used only in tests. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static String convertStreamToString(InputStream stream) {
 		BufferedReader reader = new BufferedReader(new InputStreamReader(stream));
 		StringBuilder sb = new StringBuilder();
@@ -114,7 +117,10 @@ public class StringManipulationHelper  {
 	 *
 	 * @param expected
 	 * @param actual
+	 *
+	 * @deprecated Used only in tests. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static boolean equalsToIgnoreEndline(String expected, String actual) {
 		if (expected == null && actual == null) {
 			return true;

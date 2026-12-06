@@ -101,7 +101,10 @@ public class FileDownloadUtils {
 	 * If the file name has no extension the file name is returned.
 	 * @param f a File
 	 * @return The extension
+	 *
+	 * @deprecated Used only in tests. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static String getFileExtension(File f) {
 		String fileName = f.getName();
 		String ext = "";
@@ -116,7 +119,10 @@ public class FileDownloadUtils {
 	 * is returned.
 	 * @param f A file
 	 * @return A possibly empty but non-null String.
+	 *
+	 * @deprecated Used only in tests. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static String getFilePrefix(File f) {
 		String fileName = f.getName();
 		int mid = fileName.indexOf(".");
@@ -277,7 +283,10 @@ public class FileDownloadUtils {
 	 * @throws IOException if the connection could not be opened
 	 * @author Amr ALHOSSARY
 	 * @since 7.3.0
+	 *
+	 * @deprecated Unused in BioJava. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static URLConnection openConnectionFollowingRedirects(URL url, int timeout) throws IOException {
 		Set<String> visited = new LinkedHashSet<>();
 		URL current = url;
@@ -526,7 +535,10 @@ public class FileDownloadUtils {
 	 *         hex digest of a recognised length
 	 * @author Amr ALHOSSARY
 	 * @since 7.3.0
+	 *
+	 * @deprecated Internal to downloadFile. Will be made non-public in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static Hash hashFromETag(String eTagHeaderValue) {
 		String value = normalizeETag(eTagHeaderValue);
 		if (value == null || !value.matches("[0-9a-fA-F]+")) {
@@ -549,7 +561,10 @@ public class FileDownloadUtils {
 	 *         or blank
 	 * @author Amr ALHOSSARY
 	 * @since 7.3.0
+	 *
+	 * @deprecated Internal to downloadFile. Will be made non-public in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static String normalizeETag(String eTagHeaderValue) {
 		if (eTagHeaderValue == null) {
 			return null;
@@ -573,7 +588,10 @@ public class FileDownloadUtils {
 	 * @param hexDigest the digest, in hex
 	 * @author Amr ALHOSSARY
 	 * @since 7.3.0
+	 *
+	 * @deprecated Internal to downloadFile. Will be made non-public in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static void writeHashFile(File localDestination, Hash hash, String hexDigest) {
 		if (hash == null || hash == Hash.UNKNOWN || hexDigest == null) {
 			return;
@@ -595,7 +613,10 @@ public class FileDownloadUtils {
 	 * @throws IOException if the file could not be read
 	 * @author Amr ALHOSSARY
 	 * @since 7.3.0
+	 *
+	 * @deprecated Internal to downloadFile. Will be made non-public in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static String computeHash(File file, Hash hash) throws IOException {
 		try (InputStream in = new BufferedInputStream(Files.newInputStream(file.toPath()), DIGEST_BUFFER_SIZE)) {
 			return computeHash(in, hash);
@@ -611,7 +632,10 @@ public class FileDownloadUtils {
 	 * @throws IOException if the stream could not be read
 	 * @author Amr ALHOSSARY
 	 * @since 7.3.0
+	 *
+	 * @deprecated Internal to downloadFile. Will be made non-public in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static String computeHash(InputStream in, Hash hash) throws IOException {
 		MessageDigest digest = newDigest(hash);
 		byte[] buffer = new byte[DIGEST_BUFFER_SIZE];
@@ -632,7 +656,10 @@ public class FileDownloadUtils {
 	 * @throws IOException if the file could not be read
 	 * @author Amr ALHOSSARY
 	 * @since 7.3.0
+	 *
+	 * @deprecated Internal to downloadFile. Will be made non-public in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static boolean verifyHash(File file, Hash hash, String expectedHex) throws IOException {
 		return expectedHex != null && expectedHex.trim().equalsIgnoreCase(computeHash(file, hash));
 	}
@@ -861,7 +888,10 @@ public class FileDownloadUtils {
 	 * @return path in Unix convention
 	 * @author Peter Rose
 	 * @since 3.2
+	 *
+	 * @deprecated Used only in tests. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static String toUnixPath(String path) {
 		String uPath = path;
 		if (uPath.contains("\\")) {

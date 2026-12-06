@@ -40,7 +40,10 @@ import java.util.Set;
 /**
  *
  * @author Peter
+ *
+ * @deprecated Unused in BioJava. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class SystematicSolver implements QuatSymmetrySolver {
 	private QuatSymmetrySubunits subunits = null;
 	private QuatSymmetryParameters parameters = null;

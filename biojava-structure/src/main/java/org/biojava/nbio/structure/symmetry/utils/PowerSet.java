@@ -42,7 +42,9 @@ import org.biojava.nbio.structure.symmetry.core.QuatSymmetryDetector;
  * @author Aleix Lafita
  * @since 5.0.0
  *
+ * @deprecated Unused in BioJava. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class PowerSet<T> {
 
 	public PowerSet() {

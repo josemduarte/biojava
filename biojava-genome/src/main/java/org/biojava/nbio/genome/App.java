@@ -26,7 +26,9 @@ import org.slf4j.LoggerFactory;
 /**
  * Hello world!
  *
+ * @deprecated A Maven template placeholder. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class App {
 
 	private static final Logger logger = LoggerFactory.getLogger(App.class);

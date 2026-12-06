@@ -24,7 +24,10 @@ import java.util.Iterator;
 
 /**
  * Created by douglas on 1/23/15.
+ *
+ * @deprecated Unused in BioJava. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class AugmentedResidueRange extends ResidueRangeAndLength {
 
 	private final AtomPositionMap map;

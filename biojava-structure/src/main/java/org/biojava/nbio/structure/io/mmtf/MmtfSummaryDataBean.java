@@ -30,7 +30,9 @@ import org.biojava.nbio.structure.Chain;
  * Class to store the summary data for a given structure.
  * @author Anthony Bradley
  *
+ * @deprecated RCSB no longer serves MMTF. Use BinaryCIF instead. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class MmtfSummaryDataBean {
 
 	private Map<String, Integer> chainIdToIndexMap;

@@ -77,6 +77,10 @@ public class SmithWaterman3Daligner extends AbstractStructureAlignment implement
 	private static final String version = "1.1";
 	private SmithWaterman3DParameters params;
 
+	/**
+	 * @deprecated Developer test code with hard-coded paths. To be removed in BioJava 8.
+	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static void main(String[] args) throws ConfigurationException {
 		UserArgumentProcessor processor = new SmithWatermanUserArgumentProcessor();
 		processor.process(args);

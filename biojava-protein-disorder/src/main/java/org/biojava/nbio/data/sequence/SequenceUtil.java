@@ -108,7 +108,10 @@ public final class SequenceUtil {
 	/**
 	 * Ambiguous DNA chars : AGTCRYMKSWHBVDN // differs from protein in only one
 	 * (!) - B char
+	 *
+	 * @deprecated Unused in BioJava. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static boolean isNonAmbNucleotideSequence(String sequence) {
 	sequence = SequenceUtil.cleanSequence(sequence);
 	if (SequenceUtil.DIGIT.matcher(sequence).find()) {
@@ -140,7 +143,10 @@ public final class SequenceUtil {
 	 *
 	 * @param sequence
 	 * @return cleaned up sequence
+	 *
+	 * @deprecated Unused in BioJava. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static String deepCleanSequence(String sequence) {
 	sequence = SequenceUtil.cleanSequence(sequence);
 	sequence = SequenceUtil.DIGIT.matcher(sequence).replaceAll("");
@@ -206,7 +212,10 @@ public final class SequenceUtil {
 	 * @param width
 	 *            - the maximum number of characters to write in one line
 	 * @throws IOException
+	 *
+	 * @deprecated Unused in BioJava. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static void writeFasta(final OutputStream outstream,
 		final List<FastaSequence> sequences, final int width)
 		throws IOException {
@@ -263,7 +272,10 @@ public final class SequenceUtil {
 	 * @param os
 	 * @param sequences
 	 * @throws IOException
+	 *
+	 * @deprecated Unused in BioJava. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static void writeFasta(final OutputStream os,
 		final List<FastaSequence> sequences) throws IOException {
 	final OutputStreamWriter outWriter = new OutputStreamWriter(os);

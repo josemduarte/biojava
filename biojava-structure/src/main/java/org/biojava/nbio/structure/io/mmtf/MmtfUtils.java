@@ -64,7 +64,9 @@ import org.slf4j.LoggerFactory;
  * A utils class of functions needed for Biojava to read and write to mmtf.
  * @author Anthony Bradley
  *
+ * @deprecated RCSB no longer serves MMTF. Use BinaryCIF instead. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class MmtfUtils {
 
 	private static final Logger LOGGER = LoggerFactory.getLogger(MmtfUtils.class);

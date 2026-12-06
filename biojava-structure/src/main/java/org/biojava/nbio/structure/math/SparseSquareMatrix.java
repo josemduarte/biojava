@@ -41,8 +41,10 @@ import java.io.Serializable;
  *  <i>Introduction to Programming in Java: An Interdisciplinary Approach</i> by Robert Sedgewick and Kevin Wayne.
  *
  *
- **/
+ * @deprecated Unused in BioJava. To be removed in BioJava 8.
+ */
 
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class SparseSquareMatrix implements Serializable {
 	/**
 	 *

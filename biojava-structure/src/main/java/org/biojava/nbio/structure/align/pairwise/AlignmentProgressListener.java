@@ -34,7 +34,9 @@ import java.util.List;
  *
  * @author andreas
  *
+ * @deprecated BioJava 8 removes AWT/Swing from the library modules. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class AlignmentProgressListener
 {
 

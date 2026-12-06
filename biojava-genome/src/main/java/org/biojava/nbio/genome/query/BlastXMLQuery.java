@@ -34,7 +34,10 @@ import java.util.List;
 /**
  *
  * @author Scooter Willis 
+ *
+ * @deprecated A developer script, not part of the BioJava API. Use {@link org.biojava.nbio.core.search.io.blast.BlastXMLParser} instead. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class BlastXMLQuery {
 
 	private static final Logger logger = LoggerFactory.getLogger(BlastXMLQuery.class);

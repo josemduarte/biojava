@@ -25,7 +25,9 @@ import java.io.*;
  *
  * @author andreas
  *
+ * @deprecated Unused in BioJava. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class AlignmentResult implements Serializable
 {
 

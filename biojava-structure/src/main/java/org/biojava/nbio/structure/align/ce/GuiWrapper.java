@@ -36,8 +36,10 @@ import java.util.List;
  *
  * @author Andreas Prlic
  *
+ * @deprecated BioJava 8 removes AWT/Swing from the library modules. To be removed in BioJava 8.
  */
 
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class GuiWrapper {
 
 	static final String guiPackage = "org.biojava.nbio.structure.gui";

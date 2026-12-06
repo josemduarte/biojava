@@ -26,6 +26,10 @@ import org.biojava.nbio.structure.align.StrucAligParameters;
 import org.biojava.nbio.structure.align.helper.AligMatEl;
 import org.biojava.nbio.structure.jama.Matrix;
 
+/**
+ * @deprecated Unused in BioJava. To be removed in BioJava 8.
+ */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class AligNPE {
 
 	public AligNPE() {

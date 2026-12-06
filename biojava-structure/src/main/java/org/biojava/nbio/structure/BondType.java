@@ -24,7 +24,10 @@ package org.biojava.nbio.structure;
 /**
  * Work in progress - NOT final!
  * @author Jules Jacobsen jacobsen@ebi.ac.uk
+ *
+ * @deprecated Unused in BioJava. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public enum BondType {
 	UNDEFINED, COVALENT, IONIC, HBOND, VANDERWAALS, HYDROPHOBIC, METAL, PLANAR, ATOM_PLANE;
 }

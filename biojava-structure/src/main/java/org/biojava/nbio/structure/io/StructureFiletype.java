@@ -12,6 +12,10 @@ public enum StructureFiletype {
     PDB(new PDBFileReader().getExtensions()),
     CIF(new CifFileReader().getExtensions()),
     BCIF(new BcifFileReader().getExtensions()),
+    /**
+     * @deprecated RCSB no longer serves MMTF. Use BinaryCIF instead. To be removed in BioJava 8.
+     */
+    @Deprecated(since = "7.5.0", forRemoval = true)
     MMTF(new MMTFFileReader().getExtensions()),
     UNKNOWN(Collections.emptyList());
 

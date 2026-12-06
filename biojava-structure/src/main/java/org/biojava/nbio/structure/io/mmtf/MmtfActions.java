@@ -36,7 +36,9 @@ import org.rcsb.mmtf.encoder.WriterUtils;
  * A class of functions for reading and writing Biojava structures using MMTF
  * @author Anthony Bradley
  *
+ * @deprecated RCSB no longer serves MMTF. Use BinaryCIF instead. To be removed in BioJava 8.
  */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class MmtfActions {
 
 	/**

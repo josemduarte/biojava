@@ -472,7 +472,10 @@ public class UncompressInputStream extends FilterInputStream {
 	 * @param out A destination for the result. It is closed after data is sent.
 	 * @return number of bytes sent to the output stream,
 	 * @throws IOException for any error
+	 *
+	 * @deprecated Used only in tests. To be removed in BioJava 8.
 	 */
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static long uncompress(String fileInName, FileOutputStream out)
 			throws IOException {
 		long start = System.currentTimeMillis();
@@ -496,7 +499,10 @@ public class UncompressInputStream extends FilterInputStream {
 	* @param out the destination OutputStream. It is NOT closed.
 	* @return number of bytes sent to the output stream
 	* @throws IOException for any error
+	*
+	* @deprecated Used only in tests. To be removed in BioJava 8.
 	*/
+	@Deprecated(since = "7.5.0", forRemoval = true)
 	public static long uncompress(InputStream in, OutputStream out)
 		throws IOException {
 		UncompressInputStream ucis = new UncompressInputStream(in);

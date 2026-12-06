@@ -25,6 +25,10 @@ import org.biojava.nbio.structure.symmetry.utils.BlastClustReader;
 import java.util.*;
 import java.util.Map.Entry;
 
+/**
+ * @deprecated Unused in BioJava. To be removed in BioJava 8.
+ */
+@Deprecated(since = "7.5.0", forRemoval = true)
 public class ProteinComplexSignature {
 	private BlastClustReader blastClust = null;
 	private String pdbId = "";
